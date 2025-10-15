@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Efemena  
+# Hi, I'm Efemena  
 ![Banner](https://capsule-render.vercel.app/api?type=waving&color=456665&height=220&section=header&text=Efemena%20Esegbue%20|%20Problem%20Solver&fontSize=35&fontColor=ffffff&animation=fadeIn)  
 
 > **Problem Solver | Fullstack Engineer | Linux Enthusiast**  
